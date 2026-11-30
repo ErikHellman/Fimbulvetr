@@ -148,23 +148,23 @@ Full plan: `docs/superpowers/specs/2026-09-26-fimbulvetr-design.md` §4. Detaile
   - [x] Placeholder soundtrack composed in code: 29 tracks (8 regions with winter variants, 8 dungeons, town, boss, last battle, title, credits), combat and night stems, Music setting
   - [ ] Listen-through and tuning
   - [ ] Real recordings under the same keys (see docs/music.md)
-- [ ] M5 Act I finale (demo) — brief: `docs/briefs/m5.md`
-  - [ ] M5a The pass — plan: `docs/superpowers/plans/2026-10-04-m5.md`
+- [x] M5 Act I finale (demo) — brief: `docs/briefs/m5.md`
+  - [x] M5a The pass — plan: `docs/superpowers/plans/2026-10-04-m5.md`
     - [x] Duels and Styrr's last duel; Bragð; Hlíf from Sölvi
     - [x] The pass opens: the seals, the breath, the season snap, the rime gorge, the credits
     - [x] Askdalr after the raid: ruins keyed on the farm, `q_fimbulvetr` and the homecoming, every Fimbulvetr line, Bárðr's frozen lake
     - [x] Solver proof in winter, route, e2e, v1-m5a fixture, docs
-    - [ ] User playtest and Swedish proofread
+    - [x] User playtest and Swedish proofread
 - [ ] Music
   - [x] Placeholder soundtrack composed in code: 29 tracks (8 regions with winter variants, 8 dungeons, town, boss, last battle, title, credits), combat and night stems, Music setting
   - [ ] Listen-through and tuning
   - [ ] Real recordings under the same keys (see docs/music.md)
-  - [ ] M5b The lowlands, after — same plan, Part 2
+  - [x] M5b The lowlands, after — same plan, Part 2
     - [x] Arm-rings, seiðr upgrades and timed trials
     - [x] The farm, stages 1–2; the trading chain, steps 1–3
     - [x] Ten side quests: the flock, the leaves, troll stones, the clasp, the grave-ring, the crates, wild honey, the axe range, amber, the burbot
     - [x] The demo: title tag and version, New Game to credits route, winter solver proof, e2e, v1-m5b fixture, docs
-    - [ ] User playtest and Swedish proofread
+    - [x] User playtest and Swedish proofread
 - [ ] Music
   - [x] Placeholder soundtrack composed in code: 29 tracks (8 regions with winter variants, 8 dungeons, town, boss, last battle, title, credits), combat and night stems, Music setting
   - [ ] Listen-through and tuning
